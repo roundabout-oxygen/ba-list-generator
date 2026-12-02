@@ -796,7 +796,7 @@
     "hard_farmable": "○",
     "shop_farmable": "-",
     "event_reward": "-",
-    "note": "",
+    "note": "同行実習",
     "id": "char_032"
   },
   {
@@ -1096,7 +1096,7 @@
     "hard_farmable": "○",
     "shop_farmable": "-",
     "event_reward": "-",
-    "note": "",
+    "note": "同行実習",
     "id": "char_044"
   },
   {
@@ -1121,7 +1121,7 @@
     "hard_farmable": "○",
     "shop_farmable": "-",
     "event_reward": "-",
-    "note": "",
+    "note": "同行実習",
     "id": "char_045"
   },
   {
@@ -1621,7 +1621,7 @@
     "hard_farmable": "-",
     "shop_farmable": "○",
     "event_reward": "-",
-    "note": "",
+    "note": "同行実習",
     "id": "char_065"
   },
   {
@@ -2314,7 +2314,7 @@
     "recruitment_symbol": "○",
     "recruitment_type": "normal",
     "recruitment_label": "恒常（通常募集）",
-    "obtain_symbol": "-",
+    "obtain_symbol": "○",
     "release_date": "2022/04/06",
     "release_year": 2022,
     "impl_order": 93,
@@ -6973,5 +6973,55 @@
     "event_reward": "-",
     "note": "",
     "id": "char_279"
+  },
+  {
+    "name": "ウララ",
+    "rarity": "★3",
+    "icon": "icons/ウララ.png",
+    "weapon": "HG",
+    "cover": "×",
+    "role": "SPECIAL",
+    "pos": "BACK",
+    "class": "サポーター",
+    "school": "ワイルドハント",
+    "attack_type": "貫通",
+    "defense_type": "特殊装甲",
+    "recruitment_symbol": "○",
+    "recruitment_type": "normal",
+    "recruitment_label": "恒常（通常募集）",
+    "obtain_symbol": "-",
+    "release_date": "2026/11/25",
+    "release_year": 2026,
+    "impl_order": 280,
+    "hard_farmable": "-",
+    "shop_farmable": "-",
+    "event_reward": "-",
+    "note": "",
+    "id": "char_280"
+  },
+  {
+    "name": "マナミ",
+    "rarity": "★3",
+    "icon": "icons/マナミ.png",
+    "weapon": "SMG",
+    "cover": "○",
+    "role": "STRIKER",
+    "pos": "FRONT",
+    "class": "タンク",
+    "school": "ワイルドハント",
+    "attack_type": "振動",
+    "defense_type": "特殊装甲",
+    "recruitment_symbol": "○",
+    "recruitment_type": "normal",
+    "recruitment_label": "恒常（通常募集）",
+    "obtain_symbol": "-",
+    "release_date": "2026/11/25",
+    "release_year": 2026,
+    "impl_order": 281,
+    "hard_farmable": "-",
+    "shop_farmable": "-",
+    "event_reward": "-",
+    "note": "",
+    "id": "char_281"
   }
 ]
